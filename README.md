@@ -18,3 +18,9 @@ against r1 (game 0.85).
 
 Run locally: `python3 main.py` (set `MAKEFUN_OUTPUT_DIR` to
 redirect the output directory).
+
+![make.fun](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e.svg)
+![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/bayusd/makefun-fried-rice-r2fix/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/bayusd/makefun-fried-rice-r2fix/reward.svg)
+
+Bounty: https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e
